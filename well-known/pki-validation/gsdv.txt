@@ -1,0 +1,11 @@
+# REPLACE THIS WITH YOUR ACTUAL DOMAIN VALIDATION CODE FROM THE CA
+# This is a placeholder - you must replace this entire content with the
+# exact DVC string provided by GlobalSign or your Certificate Authority
+
+PLACEHOLDER_DVC_CODE_REPLACE_WITH_ACTUAL_CODE_FROM_CA
+
+# Instructions:
+# 1. Delete all content in this file
+# 2. Paste only the DVC code provided by the CA (no extra spaces or newlines)
+# 3. Save the file
+# 4. Rebuild and redeploy the container
